@@ -12,6 +12,7 @@ C++-olio-ohjelmoinnin kurssin harjoitustehtävät. Jokainen tehtävä on oma Qt 
 | `h3a` | Periytyminen | Kantaluokka `Chef` ja siitä periytyvä `ItalianChef`. Kantaluokan konstruktorin kutsuminen, destruktorit ja `protected`-jäsenet. |
 | `h3b` | Polymorfismi | Kantaluokka `Animal` ja periytyvä `Dog`. Virtuaaliset metodit, `override`, virtuaalinen destruktori ja `unique_ptr<Animal>`-oliot vektorissa. |
 | `h4`  | Kompositio | `Car` koostuu `Engine`-oliosta ja neljästä `Wheel`-oliosta jäsenmuuttujina. UML-luokkakaavion tulkinta, `= default` -konstruktorit ja jäsenmuuttujien oletusarvot. |
+| `h5` | Osoittimet ja referenssit | Osoitin (`*`, `&`) ja referenssi muuttujaan, ja niiden ero. `ClassA1` saa `ClassB`-olion arvona (kopio), `ClassA2` viittauksena (`ClassB&`), jolloin alkuperäinen olio muuttuu. Referenssijäsenen alustus alustuslistassa. |
 
 ## Käsitteet, joita harjoiteltiin
 
